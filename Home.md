@@ -1,1 +1,1 @@
-Welcome to the Tusk wiki!
+Welcome and thanks for using Tusk.  This Wiki serves to help guide new users and understand what to expect from tusk.
