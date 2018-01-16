@@ -1,1 +1,0 @@
-Welcome, and thanks for using Tusk.
