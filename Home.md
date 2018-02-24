@@ -1,6 +1,6 @@
 # What is Tusk?
 
-Tusk is a **Browser Extension** for interacting with KeePass data.  It is designed to operate _independently_ of your other kepass applications.** You don't need to have any programs or plugins** for tusk to work as intended.  Tusk takes a cloud-first approach to managing your keepass databases: it currently works with
+Tusk is a **Browser Extension** for interacting with KeePass data.  It is designed to operate _independently_ of your other kepass applications. **You don't need to have any programs or plugins** for tusk to work as intended.  Tusk takes a cloud-first approach to managing your keepass databases: it currently works with
 
 * Drobpox (recommended)
 * Google Drive
