@@ -22,4 +22,8 @@ If you're here, odds are you didn't follow best practices. Go do that first.
 
 > I added a webdav account in Tusk, but it didn't locate my keepass file.
 
-Tusk conducts a breadth-first search of your webdav server to find files ending in *.kdbx
+Tusk conducts a breadth-first search of your webdav server to find files ending in *.kdbx.  The deeper your file is, the longer it will take tusk to find.  Tusk also gives up at a depth of 5.  To solve this issue, try putting your keepass file in the root folder of your webdav account's file space and re-running a server scan from the `settings -> manage providers -> webdav` page
+
+> I added a new keepass file, but Tusk can't find it.
+
+See above.  Re-run server scan.
