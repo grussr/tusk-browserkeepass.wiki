@@ -12,6 +12,8 @@ Tusk is a **Browser Extension** for interacting with KeePass data.  It is design
 
 This section provides how-to instructions for various features of Tusk.
 
+* [[Webdav Support]] - Support for WebDAV file servers.
+
 # How it works: Implementation Details
 
 This section provides in-depth information about how tusk works under the hood.  We aim to provide better transparency and give users peace-of-mind.  Tusk may not be perfect, but it's better than proprietary black-box applications that hide design flaws from the community.
