@@ -1,7 +1,7 @@
 This page pertains to:
 
-* Your KeePass database file
-* Your keyfiles
+* KeePass database files
+* Keyfiles
 
 To find out how Tusk handles your master password, read [[Credential Cache Memory]].
 
