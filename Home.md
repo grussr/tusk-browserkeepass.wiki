@@ -20,4 +20,4 @@ This section provides how-to instructions for various features of Tusk.
 This section provides in-depth information about how tusk works under the hood.  We aim to provide better transparency and give users peace-of-mind.  Tusk may not be perfect, but it's better than proprietary black-box applications that hide design flaws from the community.
 
 * [[Credential Cache Memory]] - How Tusk can optionally keep your master password cached.
-* [[Sensitive Data]] - How Tusk handles your sensitive data like your KeePass database and keyfiles.
+* [[Sensitive Data]] - How Tusk handles sensitive data like KeePass databases and keyfiles.
