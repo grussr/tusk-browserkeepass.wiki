@@ -1,5 +1,14 @@
 Tusk can fetch your keepass databases from a webdav server like **OwnCloud** or **NextCloud**.
 
+## How to use:
+
+* Enable WebDAV `settings ➡️ Manage Databases`
+* Read **Best Practices** below.
+* Enter the following information about your webdav server:
+  * URL: the **base URL** of your webdav server.  For example, `https://server.com:5005`
+  * Username: your webdav username
+  * Password: your webdav password (NOT your keepass password)
+
 ## Security 
 
 If you use WebDAV, Tusk will store the login details for your chosen WebDAV server in browser local storage.  Implementations vary by browser, but this storage area is always un-encrypted and on-disk.  This means that if an attacker has physical access to your computer, they may be able to recover the username and password to your webdav server by scanning the contents of your hard drive.
