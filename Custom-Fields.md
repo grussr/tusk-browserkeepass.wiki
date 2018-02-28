@@ -1,6 +1,6 @@
 The following custom fields are supported by Tusk.  You can set custom fields with KeePassXC and KeeWeb.
 
-## TUSK_URLS
+### TUSK_URLS
 
 * Purpose: allow users to specify a list of domains that Tusk should always recognize as matching an entries.
 * Example: `https://google.com/,https://server.example.com/login/foo.aspx`
