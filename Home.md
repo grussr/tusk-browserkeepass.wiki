@@ -15,7 +15,7 @@ This section provides how-to instructions for various features of Tusk.
 
 * [[WebDAV Support]] - Support for WebDAV file servers.
 * [[Custom Fields]] - list of custom fields that Tusk supports.
-* [[Warnings & Errors]] - An explanation of the messages you may encounter.
+* [[Warnings and Errors]] - An explanation of the messages you may encounter.
 
 # How it works: Implementation Details
 
