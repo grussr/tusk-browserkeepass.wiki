@@ -23,3 +23,7 @@ This section provides in-depth information about how tusk works under the hood. 
 
 * [[Credential Cache Memory]] - How Tusk can optionally keep your master password cached.
 * [[Sensitive Data]] - How Tusk handles sensitive data like KeePass databases and keyfiles.
+
+## Security
+
+Tusk is not vulnerable to [this serious CKP flaw](https://subdavis.com/blog/jekyll/update/2017/01/02/ckp-security-flaw.html).  To understand why, read the article and implementation details above
