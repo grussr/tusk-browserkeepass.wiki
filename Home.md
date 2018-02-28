@@ -2,11 +2,11 @@
 
 Tusk is a **Browser Extension** for interacting with KeePass data.  It is designed to operate _independently_ of your other kepass applications. **You don't need to have any programs or plugins** for tusk to work as intended.  Tusk takes a cloud-first approach to managing your keepass databases. It currently works with:
 
-* Drobpox (recommended)
-* Google Drive
-* Microsoft OneDrive
-* OwnCloud
-* NextCloud
+* [Drobpox](https://www.dropbox.com) (recommended)
+* [Google Drive](https://www.google.com/drive/)
+* [Microsoft OneDrive](https://onedrive.live.com/)
+* [OwnCloud](https://owncloud.org/)
+* [NextCloud](https://nextcloud.com/)
 * One-time local file import
 
 # User Guide
