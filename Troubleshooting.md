@@ -7,7 +7,7 @@ This error happens when your password is not accepted.
 * Verify that your database works on https://app.keeweb.info - we use the same crypto engine, and if it doesn't work there, it won't work in Tusk.  If it won't open there, it might be a bug with keeweb/kdbxweb
 * 
 
-## No databases found in Google Drive (or Dropbox or OneDrive)
+## No databases found in Google Drive / Dropbox / OneDrive
 * Make sure the file extension is `.kdbx`
 * Create a copy of your database and store it in the cloud provider.
 * Reauthorize the provider.
