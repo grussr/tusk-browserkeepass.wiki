@@ -1,4 +1,7 @@
-This page provides troubleshooting information for common issues with Tusk.  If you open an issue for one of the following topics without troubleshooting, don't expect much of a response.
+This page provides troubleshooting information for common issues with Tusk.  If you open an issue for one of the following topics without troubleshooting, don't expect much of a response.n 
+
+## Every issue:
+Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
 
 ## Error: InvalidKey
 This error happens when your password is not accepted.
