@@ -10,6 +10,7 @@ This error happens when your password is not accepted.
 * Verify that your database works on https://app.keeweb.info - we use the same crypto engine, and if it doesn't work there, it won't work in Tusk.  If it won't open there, it might be a bug with keeweb/kdbxweb
 * Create a new copy of your database with different crypto functions.  Start with AES + AES.  Try ChaCha20 + Argon2.  If you find a combination that works, open an issue and tell me what combination doesn't work.
 * Create a new copy of your database with a different keyfile, or no keyfile.  If this works, open an issue and tell me what sort of file your non-working keyfile is.  If it is XML, please paste an exact text copy of your keyfile without the sensitive data parts in the github issue.
+* If you can create a new sample database with keyfile that produces the bug, upload the sample database, keyfile, and password to a github issue.  This is the **BEST** way to help me debug issues.
 
 ## No databases found in Google Drive / Dropbox / OneDrive
 * Make sure the file extension is `.kdbx`
