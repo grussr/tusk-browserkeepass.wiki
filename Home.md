@@ -6,6 +6,7 @@ Tusk is a **Browser Extension** for interacting with KeePass data.  It is design
 * [Google Drive](https://www.google.com/drive/)
 * [Microsoft OneDrive](https://onedrive.live.com/)
 * [OwnCloud](https://owncloud.org/)
+* [pCloud](https://www.pcloud.com/)
 * [NextCloud](https://nextcloud.com/)
 * One-time local file import
 
