@@ -6,6 +6,7 @@
 * [[Webdav Support]]
 * [[Custom Fields]]
 * [[Warnings and Errors]]
+* [[User Interaction]]
 
 ## Technical Details
 * [[Credential Cache Memory]]
