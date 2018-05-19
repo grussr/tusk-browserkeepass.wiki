@@ -8,6 +8,8 @@ This behavior is broken in Chrome on Linux.
 
 ## Navigation
 
+To enable hotkey navigation, got to `settings -> advanced` and toggle `Enable Hotkey Navigation`
+
 From the entry list view, the first entry is always auto-selected.  
 
 * `ENTER` will autofill the selected entry
