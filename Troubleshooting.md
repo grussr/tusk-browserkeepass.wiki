@@ -21,3 +21,15 @@ This error happens when your password is not accepted.
 * Re-authorize and see if it comes up.
 * For dropbox, try a shared link instead.
 
+## Google Drive: Constant Reauthorization
+
+During normal usage, you may see a page that looks like this:
+
+![Reauthorize](https://i.imgur.com/0gsNXbw.png)
+
+**The Problem**: You have more than 1 account enabled in your browser, and the account used for accessing Google Drive is not the primary account.  When your access token expires (this happens at regular intervals), the browser attempts to refresh it in the background.  It automatically chooses the primary account on your browser for the refresh, which is the wrong account for the file you need, so the request fails and this screen is presented.
+
+**The solution**: Make the Google account you need for tusk your primary account.  The primary account is the one at the top of the list [on Google's Account Page](https://accounts.google.com/AccountChooser).
+
+1. Remove all accounts except for the one Tusk needs on the [Google Logout Page](https://accounts.google.com/logout)
+2. With your Tusk Google account now at the top of the list, add the others back as non-primary.
