@@ -13,4 +13,4 @@
 * [[Sensitive Data]]
 
 ## Troubleshooting
-* [[troubleshooting]]
+* [[Troubleshooting]]
