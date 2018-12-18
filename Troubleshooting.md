@@ -33,3 +33,5 @@ During normal usage, you may see a page that looks like this:
 
 1. Remove all accounts except for the one Tusk needs on the [Google Logout Page](https://accounts.google.com/logout)
 2. With your Tusk Google account now at the top of the list, add the others back as non-primary.
+
+**Disclaimer** This solution doesn't always work.  There appear to be other problems lurking in the shadows that cause your token to become revoked.
